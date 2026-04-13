@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Rithika S</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-logo">Portfolio<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <p class="page-breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      <h1>Get In <span>Touch</span></h1>
+      <p class="page-sub">Open to internships, collaborations &amp; interesting projects</p>
+    </div>
+  </div>
+
+  <section class="page-section">
+    <div class="container">
+      <div class="contact-wrapper">
+
+        <div class="contact-info fade-in">
+          <p>I'm currently open to internship opportunities, collaborations, and interesting projects. Feel free to reach out — I'd love to connect!</p>
+          <div class="contact-items">
+            <a href="mailto:rithikastalin2006@gmail.com" class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>rithikastalin2006@gmail.com</span>
+            </a>
+            <a href="tel:9629631537" class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>9629631537</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="contact-item">
+              <i class="fab fa-linkedin"></i>
+              <span>LinkedIn Profile</span>
+            </a>
+            <a href="https://leetcode.com" target="_blank" class="contact-item">
+              <i class="fas fa-code"></i>
+              <span>LeetCode Profile</span>
+            </a>
+          </div>
+          <a href="Rithika resume ^J^J.pdf" download="Rithika_Resume.pdf" class="btn btn-primary" style="margin-top:2rem; display:inline-flex;">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+
+        <form class="contact-form fade-in" id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required/>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required/>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What's this about?"/>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+          <p class="form-success" id="form-success">Thanks! I'll get back to you soon.</p>
+        </form>
+
+      </div>
+
+      <div class="page-nav-btns">
+        <a href="projects.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Projects</a>
+        <a href="index.html" class="btn btn-ghost"><i class="fas fa-home"></i> Back to Home</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed &amp; Built by <span>Rithika S</span> &copy; 2025</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>

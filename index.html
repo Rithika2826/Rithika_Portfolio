@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rithika S | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">Portfolio<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi there, I'm</p>
+      <h1 class="hero-name">Rithika S</h1>
+      <div class="hero-roles">
+        <span id="role-text"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        B.Tech Computer Science &amp; Business Systems student passionate about
+        Machine Learning, AI, and building impactful applications.
+      </p>
+      <div class="hero-btns">
+        <a href="projects.html" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="Rithika resume ^J^J.pdf" download="Rithika_Resume.pdf" class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
+        <a href="contact.html" class="btn btn-ghost"><i class="fas fa-envelope"></i> Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://leetcode.com" target="_blank" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+        <a href="mailto:rithikastalin2006@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SUMMARY -->
+  <section class="summary-section">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text fade-in">
+          <p>I'm a pre-final year B.Tech student at <strong>KPR Institute of Engineering and Technology</strong>, Coimbatore, specializing in Computer Science and Business Systems with a CGPA of <strong>8.26</strong>.</p>
+          <p>My passion lies at the intersection of <strong>Machine Learning</strong> and practical software development. I enjoy building intelligent applications that solve real-world problems — from medicine finders to AI-powered study assistants.</p>
+          <p>I've also gained hands-on industry experience as a <strong>Web Development Intern</strong> at Launch Web Dreams, working on responsive frontend interfaces.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">8.26</span><span class="stat-label">CGPA</span></div>
+            <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Projects</span></div>
+            <div class="stat"><span class="stat-num">3</span><span class="stat-label">Certifications</span></div>
+          </div>
+        </div>
+        <div class="about-edu fade-in">
+          <h3>Education</h3>
+          <div class="edu-card">
+            <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="edu-info">
+              <h4>B.Tech — CS &amp; Business Systems</h4>
+              <p>KPR Institute of Engineering and Technology, Coimbatore</p>
+              <span class="edu-meta">Sept 2023 – May 2027 &nbsp;|&nbsp; CGPA: 8.26</span>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon"><i class="fas fa-school"></i></div>
+            <div class="edu-info">
+              <h4>HSC</h4>
+              <p>Kongu Matriculation Higher Secondary School, Namakkal</p>
+              <span class="edu-meta">Jun 2022 – Mar 2023 &nbsp;|&nbsp; 91.16%</span>
+            </div>
+          </div>
+          <!-- Certifications mini -->
+          <h3 style="margin-top:1.8rem;">Certifications</h3>
+          <div class="cert-mini-list">
+            <div class="cert-mini"><i class="fab fa-java"></i> Java — HackerRank</div>
+            <div class="cert-mini"><i class="fas fa-university"></i> Business Ethics — NPTEL, IIT Kharagpur (84%)</div>
+            <div class="cert-mini"><i class="fas fa-database"></i> SQL — HackerRank</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK NAV CARDS -->
+  <section class="quick-nav-section">
+    <div class="container">
+      <div class="quick-nav-grid">
+        <a href="skills.html" class="qnav-card fade-in">
+          <i class="fas fa-brain"></i>
+          <h3>Skills</h3>
+          <p>Python, ML, AI, SQL &amp; more</p>
+          <span class="qnav-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+        <a href="experience.html" class="qnav-card fade-in">
+          <i class="fas fa-briefcase"></i>
+          <h3>Experience</h3>
+          <p>Web Development Intern</p>
+          <span class="qnav-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+        <a href="projects.html" class="qnav-card fade-in">
+          <i class="fas fa-code-branch"></i>
+          <h3>Projects</h3>
+          <p>ML &amp; AI applications</p>
+          <span class="qnav-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+        <a href="contact.html" class="qnav-card fade-in">
+          <i class="fas fa-paper-plane"></i>
+          <h3>Contact</h3>
+          <p>Let's connect &amp; collaborate</p>
+          <span class="qnav-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed &amp; Built by <span>Rithika S</span> &copy; 2025</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>

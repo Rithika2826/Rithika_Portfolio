@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects | Rithika S</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-logo">Portfolio<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <p class="page-breadcrumb"><a href="index.html">Home</a> / Projects</p>
+      <h1>Featured <span>Projects</span></h1>
+      <p class="page-sub">Things I've built with ML &amp; AI</p>
+    </div>
+  </div>
+
+  <section class="page-section">
+    <div class="container">
+      <div class="projects-grid">
+
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-pills"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Affordable Medicine Finder</h3>
+          <p>An ML-based web application to identify cost-effective generic medicines from a government dataset, helping users find affordable alternatives.</p>
+          <ul class="project-highlights">
+            <li>Logistic Regression for medicine classification</li>
+            <li>Data preprocessing &amp; feature selection with Pandas</li>
+            <li>Interactive comparison UI for alternative medicines</li>
+            <li>Data cleaning &amp; model evaluation pipeline</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span><span>Streamlit</span><span>Scikit-learn</span><span>Pandas</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>AI Study Assistant</h3>
+          <p>An AI-powered RAG-based Q&amp;A system that answers questions from custom documents, enabling context-aware study assistance in real time.</p>
+          <ul class="project-highlights">
+            <li>RAG pipeline with LangChain &amp; FAISS</li>
+            <li>Document processing, chunking &amp; embedding generation</li>
+            <li>Vector similarity search with LLM integration</li>
+            <li>Real-time interactive Streamlit interface</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span><span>LangChain</span><span>FAISS</span><span>Streamlit</span><span>LLM</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="page-nav-btns">
+        <a href="experience.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Experience</a>
+        <a href="contact.html" class="btn btn-primary">Contact <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed &amp; Built by <span>Rithika S</span> &copy; 2025</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
